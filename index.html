@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Interactive Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <main class="quiz-container">
+
+        
+        <header class="quiz-header">
+            <div>
+                <h1>QuizMaster</h1>
+                <p>Test your knowledge</p>
+            </div>
+
+            <div class="timer">
+                <span>⏱</span>
+                <span id="time">30</span>s
+            </div>
+        </header>
+
+        
+        <div class="progress-section">
+            <div class="progress-info">
+                <span id="question-number">Question 1 of 10</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+        </div>
+
+        
+        <section class="question-card" id="quiz-card">
+
+            <div class="question-type" id="question-type">
+                SINGLE SELECT
+            </div>
+
+            <h2 id="question">
+                Question will appear here
+            </h2>
+
+            
+            <div id="options" class="options"></div>
+
+            
+            <div id="fill-container" class="fill-container hidden">
+                <input
+                    type="text"
+                    id="fill-answer"
+                    placeholder="Type your answer here..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <button id="next-btn" class="next-btn">
+                Next Question →
+            </button>
+
+        </section>
+
+        
+        <section id="result-card" class="result-card hidden">
+
+            <div class="trophy">🏆</div>
+
+            <h2>Quiz Completed!</h2>
+
+            <p class="result-text">
+                Great job! Here is your final score.
+            </p>
+
+            <div class="score-circle">
+                <span id="final-score">0</span>
+                <small>/ 10</small>
+            </div>
+
+            <p id="percentage">0%</p>
+
+            <p id="message"></p>
+
+            <button onclick="restartQuiz()" class="restart-btn">
+                🔄 Play Again
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
